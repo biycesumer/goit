@@ -10,3 +10,7 @@ branchdeki değişiklikler
 
 
 son eklenen değişiklik biyce
+
+
+
+master da yapılan değişiklik
